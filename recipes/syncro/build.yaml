@@ -1,11 +1,11 @@
 variables:
   numpy_version: 1.26.4
-  tensorflow_version: 2.21.0
+  tensorflow_version: "2.22.0"
   synthsr_commit: 04ab5548f4609c2b44ca51b3f4bc319b585dafa7
   synthstrip_version: '1.8'
 
 name: syncro
-version: "0.2.0"
+version: "0.3.0"
 
 copyright:
   - license: BSD-2-Clause
