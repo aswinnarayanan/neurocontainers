@@ -1,8 +1,8 @@
 variables:
-  upstream_commit: 6c378d1ae36278c9351c247e00286f19e0a893ac
+  upstream_commit: "22015455f108540d04a1fe29f0ff1630abd825af"
 
 name: openadscpu
-version: 1.0.0
+version: "1.1.0"
 copyright:
   - name: JHU Non-Profit Research Software License Agreement
     url: https://github.com/farialab/OpenADS/blob/main/LICENSE
