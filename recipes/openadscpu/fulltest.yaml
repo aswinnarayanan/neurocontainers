@@ -1,5 +1,5 @@
 name: openadscpu
-version: 1.0.0
+version: "1.1.0"
 tests:
 - name: OpenADS launcher
   command: command -v ads
@@ -9,4 +9,4 @@ tests:
   command: cat /opt/openads/source-revision
   expected_exit_code: 0
   expected_output_contains: ${upstream_commit}
-upstream_commit: 6c378d1ae36278c9351c247e00286f19e0a893ac
+upstream_commit: "22015455f108540d04a1fe29f0ff1630abd825af"
