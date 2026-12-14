@@ -1,8 +1,8 @@
 variables:
-  upstream_commit: f627b57b8f9291bfa870cb54cb21ddbeb4941d39
+  upstream_commit: "3bca9a0eee2096d72c662b0ce90fafc218283519"
 
 name: synthstroke
-version: 0.0.0
+version: "0.1.0"
 copyright:
   - license: MIT
     url: https://github.com/liamchalcroft/SynthStroke/blob/main/LICENSE
